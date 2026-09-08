@@ -1,14 +1,12 @@
-### Hi there 👋, I am Trout 🐟. Minä olen Trout
+### Hi there 👋, I am Trout 🐟.
 
-I love and majorly working daily with C++ in the game industry starting from Jan, 2008.
+I have been working daily with C++ in the game industry since January 2008.
 
-For long, I was mainly a UnrealEngine developer from 2008 till 2024. Also learned some professional CryENGINE 3 in 2013, and a bit playing with Unity3D in 2009 and 2017.
+For a long time, I was mainly a UnrealEngine developer from 2008 till 2024. Also learned some professional CryENGINE 3 in 2013, and a bit of playing with Unity3D in 2009 and 2017.
 
-Now I start to do in-house engine development and support, especially in platform area.
+I started to do in-house engine development and support, especially in the platform area(iOS/Android), in 2024.
 
-I don't do open source development, but for those open source projects I use, I will contribute back if I can, hence those depot I cloned, are majorly for PR purpose.
-
-[![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=troutzhang)](https://github.com/anuraghazra/github-readme-stats)
+I don't do open source development, but for those open source projects I use, I will contribute back if I can. Those depots I cloned are mainly for PR purposes.
 
 <!--
 **TroutZhang/TroutZhang** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
