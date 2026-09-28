@@ -30,7 +30,7 @@ https://github.com/Tencent/UnLua/pull/373
 
 https://github.com/sideeffects/HoudiniEngineForUnreal/pull/100
 
-Specially for Epic Games:
+Especially for Epic Games, some of those PRs below, made my name **troutzhang** shown in the contributors of several versions of Unreal Release Notes.
 * https://github.com/EpicGames/UnrealEngine/pull/12019
 * https://github.com/EpicGames/UnrealEngine/pull/11752
 * https://github.com/EpicGames/UnrealEngine/pull/11740
