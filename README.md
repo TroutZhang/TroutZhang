@@ -6,7 +6,44 @@ For a long time, I was mainly a UnrealEngine developer from 2008 till 2024. Also
 
 I started to do in-house engine development and support, especially in the platform area(iOS/Android), in 2024.
 
-I don't do open source development, but for those open source projects I use, I will contribute back if I can. Those depots I cloned are mainly for PR purposes.
+I don't do open source development, but for those open source projects I use, **I will contribute back if I can**. Those depots I cloned are mainly for PR purposes.
+
+For example:
+
+https://github.com/android/ndk-samples/pull/1161
+
+https://github.com/microsoft/vc-ue-extensions/pull/3
+
+https://github.com/mjansson/rpmalloc/pull/347
+
+https://github.com/wolfpld/tracy/pull/925
+
+https://github.com/hxhb/HotPatcher/pull/104
+
+https://github.com/getsentry/sentry-unreal/pull/465
+
+https://github.com/microsoft/mimalloc/pull/736
+
+https://github.com/agones-dev/agones/pull/2760
+
+https://github.com/Tencent/UnLua/pull/373
+
+https://github.com/sideeffects/HoudiniEngineForUnreal/pull/100
+
+Specially for Epic Games:
+* https://github.com/EpicGames/UnrealEngine/pull/12019
+* https://github.com/EpicGames/UnrealEngine/pull/11752
+* https://github.com/EpicGames/UnrealEngine/pull/11740
+* https://github.com/EpicGames/UnrealEngine/pull/11647
+* https://github.com/EpicGames/UnrealEngine/pull/11394
+* https://github.com/EpicGames/UnrealEngine/pull/10666
+* https://github.com/EpicGames/UnrealEngine/pull/10456
+* https://github.com/EpicGames/UnrealEngine/pull/9829
+* https://github.com/EpicGames/UnrealEngine/pull/5572
+* https://github.com/EpicGames/UnrealEngine/pull/3742
+* https://github.com/EpicGames/UnrealEngine/pull/1182
+
+
 
 <!--
 **TroutZhang/TroutZhang** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
